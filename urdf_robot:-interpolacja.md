@@ -1,4 +1,4 @@
-Krotki opis
+# Krotki opis
 
 Etap ten polegal na zmodyfikowaniu pakietu z laboratorium 3 w taki sposob, aby mozna bylo podawac koncowa pozycje robota (wartosci theta1, theta2, d3) oraz czas po jakim ma ona zostac osiagnieta. Korzystajac z interpolacji trzeba bylo zwizualizowac w RVIZ ruch robota.
 
